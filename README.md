@@ -2,6 +2,8 @@
 
 A powerful client-side JavaScript application that scans resume documents for links and displays them in a searchable, exportable table. Extract and organize links from your documents quickly and securely without uploading to external servers.
 
+![ResiScanLite Document Link Scanner logo](docs/images/resiscanlite-logo.png)
+
 ## Table of Contents
 - [Features](#features)
 - [Getting Started](#getting-started)
