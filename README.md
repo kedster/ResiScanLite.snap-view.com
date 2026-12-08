@@ -45,9 +45,9 @@ A powerful client-side JavaScript application that scans resume documents for li
 
 **Supported Formats:**
 ```
-✓ PDF files (.pdf) - Uses PDF.js for text extraction
-✓ Word documents (.doc, .docx) - Uses Mammoth.js for clean parsing
-✓ Text files (.txt, .md) - Direct text processing
+PDF files (.pdf) - Uses PDF.js for text extraction
+Word documents (.doc, .docx) - Uses Mammoth.js for clean parsing
+Text files (.txt, .md) - Direct text processing
 ```
 
 ### Step 2: Processing & Results
@@ -64,7 +64,7 @@ Once uploaded, ResiScanLite will:
 
 ### Step 3: Search & Filter
 ```
-🔍 Example Searches:
+Example Searches:
 • "github" - Find all GitHub links
 • "email" - Find email addresses
 • ".pdf" - Find all links from PDF files
@@ -98,10 +98,10 @@ Link Text,URL,Context Snippet,Source File
 JOHN DOE
 Software Developer
 
-📧 Email: john.doe@techcorp.com
-🔗 LinkedIn: https://linkedin.com/in/johndoe
-🐙 GitHub: https://github.com/johndoe
-🌐 Portfolio: www.johndoe-portfolio.dev
+Email: john.doe@techcorp.com
+LinkedIn: https://linkedin.com/in/johndoe
+GitHub: https://github.com/johndoe
+Portfolio: www.johndoe-portfolio.dev
 
 EXPERIENCE
 Senior Developer at TechCorp (https://techcorp.com)
@@ -173,44 +173,44 @@ Perfect for processing:
 
 ### Common Issues and Solutions
 
-**🚫 "No links found in uploaded files"**
+**"No links found in uploaded files"**
 - **Cause**: Document may not contain recognizable URLs or email addresses
 - **Solution**: Try with a sample document containing `https://example.com` or `test@email.com`
 - **Note**: For demo purposes, upload a text file with sample URLs
 
-**📄 PDF files not processing correctly**
+**PDF files not processing correctly**
 - **Cause**: PDF.js CDN may not be accessible or PDF contains scanned images
 - **Solution**: 
   - Ensure internet connection for PDF.js library
   - Try converting PDF to Word format first
   - Text-based PDFs work better than scanned/image PDFs
 
-**📝 Word documents showing errors**  
+**Word documents showing errors**  
 - **Cause**: Very old .doc format or corrupted file
 - **Solution**: 
   - Convert to .docx format using Microsoft Word
   - Try saving as plain text (.txt) first
   - Ensure file isn't password protected
 
-**🔍 Search not working as expected**
+**Search not working as expected**
 - **Tip**: Search works across all columns - try partial matches
 - **Example**: Search "gmail" to find all Gmail addresses
 - **Case**: Search is case-insensitive
 
-**💾 Export files not downloading**
+**Export files not downloading**
 - **Cause**: Browser popup blocker or permissions
 - **Solution**: Allow downloads from the current site
 - **Alternative**: Right-click export button and "Save Link As"
 
 ### Performance Tips
 
-**📈 Best Practices:**
+**Best Practices:**
 - **File Size**: Works best with files under 10MB
 - **File Format**: .docx and .txt process fastest
 - **Batch Processing**: Process 5-10 files at once for optimal performance
 - **Browser**: Use Chrome, Firefox, Safari, or Edge for best compatibility
 
-**⚡ Speed Optimization:**
+**Speed Optimization:**
 - Close other browser tabs to free up memory
 - Use text files for fastest processing
 - For large PDFs, try converting to Word format first
@@ -255,10 +255,10 @@ Perfect for processing:
 
 ### What Links Are Detected?
 ResiScanLite automatically finds and extracts:
-- ✅ **Web URLs**: `https://example.com`, `http://site.org`
-- ✅ **Email addresses**: `contact@company.com`, `user.name+tag@domain.co.uk`
-- ✅ **Markdown links**: `[Portfolio](https://johndoe.dev)`
-- ✅ **Protocol-less URLs**: `www.example.com`, `company.org`
+- **Web URLs**: `https://example.com`, `http://site.org`
+- **Email addresses**: `contact@company.com`, `user.name+tag@domain.co.uk`
+- **Markdown links**: `[Portfolio](https://johndoe.dev)`
+- **Protocol-less URLs**: `www.example.com`, `company.org`
 
 ## Browser Compatibility
 
